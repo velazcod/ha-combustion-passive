@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Combustion (Passive BLE)",
+        "description": "Listens passively to Combustion probe and Gauge advertisements via the Bluetooth proxy. No connections are made to the devices."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured. Only one instance is needed — it covers every Combustion device."
+    }
+  }
+}

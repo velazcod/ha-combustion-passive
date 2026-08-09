@@ -1,0 +1,13 @@
+{
+  "domain": "combustion_passive",
+  "name": "Combustion (Passive BLE)",
+  "bluetooth": [{ "manufacturer_id": 2503 }],
+  "codeowners": ["@velazcod"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com/velazcod",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
